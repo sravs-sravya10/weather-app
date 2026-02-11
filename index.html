@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <style>
+    /* Body background */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #89f7fe, #66a6ff); /* sky blue gradient */
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+
+    /* Container */
+    .container {
+      background: linear-gradient(to bottom right, #ffffff, #f1faff);
+      max-width: 400px;
+      width: 90%;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    /* Title */
+    h2 {
+      font-size: 30px;
+      color: #0077b6;
+      margin-bottom: 25px;
+    }
+
+    /* Dropdown */
+    select {
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: 1px solid #b0bec5;
+      margin-bottom: 15px;
+      width: 85%;
+      background-color: #ffffff;
+    }
+
+    /* Button */
+    button {
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: none;
+      background: #0077b6;
+      color: white;
+      cursor: pointer;
+      width: 60%;
+      transition: 0.3s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    button:hover {
+      background: #0096c7;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Weather result */
+    .weather {
+      margin-top: 25px;
+      font-size: 18px;
+      background: #caf0f8;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      color: #023e8a;
+    }
+
+    /* Responsive */
+    @media(max-width: 500px){
+      .container { padding: 25px; }
+      select, button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🌦️ Weather App</h2>
+
+    <!-- Dropdown for cities -->
+    <select id="city">
+      <option value="">Select a city</option>
+      <option value="Hyderabad,IN">Hyderabad</option>
+      <option value="Mumbai,IN">Mumbai</option>
+      <option value="Srikakulam,IN">Srikakulam</option>
+      <option value="Delhi,IN">Delhi</option>
+      <option value="Bengaluru,IN">Bengaluru</option>
+      <option value="Chennai,IN">Chennai</option>
+      <option value="Kolkata,IN">Kolkata</option>
+      <option value="Pune,IN">Pune</option>
+      <option value="Ahmedabad,IN">Ahmedabad</option>
+      <option value="Jaipur,IN">Jaipur</option>
+      <option value="Visakhapatnam,IN">Visakhapatnam</option>
+      <option value="Vijayawada,IN">Vijayawada</option>
+    </select>
+    <br>
+    <button onclick="getWeather()">Search</button>
+
+    <div class="weather" id="weather"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
